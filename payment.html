@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="relative h-screen">
+
+<img src="https://images.unsplash.com/photo-1556745753-b2904692b3cd?auto=format&fit=crop&w=1800&q=80"
+class="absolute inset-0 w-full h-full object-cover">
+
+<div class="absolute inset-0 bg-black bg-opacity-70"></div>
+
+<div class="relative z-10 flex justify-center items-center h-full">
+<div class="bg-white p-8 rounded-xl shadow w-96">
+<h2 class="text-2xl font-bold mb-6 text-center">Secure Payment</h2>
+
+<input class="w-full border p-3 mb-3" placeholder="Card Number">
+<input class="w-full border p-3 mb-3" placeholder="Expiry Date">
+<input class="w-full border p-3 mb-4" placeholder="CVV">
+
+<button onclick="alert('Payment Successful')"
+class="bg-green-600 text-white w-full py-3 rounded">
+Pay ₹1500
+</button>
+</div>
+</div>
+
+</body>
+</html>
